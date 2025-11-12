@@ -2,7 +2,7 @@
 import express from 'express';
 import mongoose from 'mongoose';
 import dotenv from 'dotenv';
-import userRouter from './src/user.js';
+import userRouter from './src/routes/user.js';
 
 
 
@@ -30,4 +30,3 @@ mongoose.connect(process.env.MONGODB_URI,{
 .catch((error)=>console.log(error));
 
 
-const router = express.Router();
